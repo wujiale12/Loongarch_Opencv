@@ -1,0 +1,8 @@
+opencv/
+build/
+install/
+*.tar.gz
+test_opencv_app
+*.o
+test_output.jpg
+.DS_Store
